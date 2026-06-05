@@ -39,7 +39,7 @@
     "access": "public"
   },
   "dependencies": {
-    "axios": "^1.7.9",
+    "axios": "^1.16.0",
     "commander": "^12.0.0",
     "@redplanethq/sdk": "0.1.9",
     "zod": "^3.22.4",
