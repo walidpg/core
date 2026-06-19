@@ -12,7 +12,7 @@
   "devDependencies": {
     "prisma": "5.4.1",
     "rimraf": "6.0.1",
-    "esbuild": "^0.25.5"
+    "esbuild": "^0.28.1"
   },
   "scripts": {
     "clean": "rimraf dist",
